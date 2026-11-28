@@ -1,0 +1,41 @@
+# Originbyte
+
+> Originbyte is a digital product engineering and digital transformation company. It builds custom software, SaaS platforms, mobile apps and AI solutions for startups and enterprises in the USA, UK, UAE, Germany and 20+ other countries.
+
+## Services
+
+- Digital Experience: website development, website redesign, UI/UX design, landing pages, graphic design
+- Product Engineering: custom software development, SaaS development, mobile app development, custom web applications, CRM development
+- AI & Automation: AI chatbot development, AI integration, AI agents, workflow automation, business process automation
+- Growth Marketing: SEO, social media marketing, performance marketing, conversion rate optimization, analytics and reporting
+
+## Industries
+
+Healthcare, fintech, education and manufacturing.
+
+## Technologies
+
+Frontend: React, Next.js, Vue.js, Angular, TypeScript. Backend: Node.js, Python, Java, .NET, Go, PHP. Mobile: Swift, Kotlin, Flutter, React Native. Cloud and DevOps: AWS, Azure, Google Cloud, Docker, Kubernetes. AI and data: OpenAI, LangChain, TensorFlow, PyTorch. Databases: PostgreSQL, MySQL, MongoDB, Redis.
+
+## Compliance
+
+Compliance-ready delivery aligned with SOC 2, ISO/IEC 27001, GDPR, HIPAA, PCI DSS, CCPA/CPRA, WCAG 2.2 AA and OWASP Top 10. Scope is confirmed per engagement.
+
+## Why Originbyte
+
+Dedicated product teams, kickoff in 48 hours, full-stack delivery under one roof, security and compliance first, transparent weekly sprint demos, and full code and IP ownership for clients.
+
+## Key facts
+
+- Free 30-minute strategy call with a 90-day roadmap
+- Discovery call within 24 hours, dedicated team assigned within 48 hours
+- Typical MVP delivery in about 12 weeks
+- Compliance-ready delivery: SOC 2, ISO 27001, GDPR, HIPAA
+
+## Pages
+
+- [Home](https://www.originbyte.com/): company overview, services, case studies, testimonials and FAQ
+- [Services](https://www.originbyte.com/#services): all service areas
+- [Case studies](https://www.originbyte.com/#portfolio): results delivered for clients
+- [FAQ](https://www.originbyte.com/#faq): answers about working with Originbyte
+- [Contact](https://www.originbyte.com/#contact): book a strategy call

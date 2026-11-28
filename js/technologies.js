@@ -1,0 +1,3 @@
+(function(){var tb=[].slice.call(document.querySelectorAll('.tch-tab')),pn=[].slice.call(document.querySelectorAll('.tch-p'));
+function sel(i,f){tb.forEach(function(t,k){var o=k===i;t.classList.toggle('on',o);t.setAttribute('aria-selected',o);t.tabIndex=o?0:-1});pn.forEach(function(p,k){p.classList.toggle('on',k===i)});if(f)tb[i].focus()}
+tb.forEach(function(t,i){t.addEventListener('click',function(){sel(i)});t.addEventListener('keydown',function(e){var n=tb.length,k=e.key,j=null;if(k==='ArrowDown'||k==='ArrowRight')j=(i+1)%n;else if(k==='ArrowUp'||k==='ArrowLeft')j=(i-1+n)%n;else if(k==='Home')j=0;else if(k==='End')j=n-1;if(j!==null){e.preventDefault();sel(j,true)}})})})();
